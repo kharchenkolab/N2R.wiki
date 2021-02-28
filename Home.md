@@ -1,1 +1,1 @@
-* [Installing N2R on Mac OS](https://github.com/kharchenkolab/N2R/wiki/Installing-N2R-for-Mac-OS)
+* [Installing N2R for Mac OS](https://github.com/kharchenkolab/N2R/wiki/Installing-N2R-for-Mac-OS)
