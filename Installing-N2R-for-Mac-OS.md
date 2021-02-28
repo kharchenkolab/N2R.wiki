@@ -1,4 +1,14 @@
-Users may wish to install the package from source, either using
+The package N2R is [currently on CRAN](https://CRAN.R-project.org/package=N2R). We recommend that Mac OS users install via the binaries provided there, using the command:
+
+```
+install.packages('N2R')
+```
+
+This is the way we would recommend users install `N2R`. 
+
+*********************
+
+Before N2R was on CRAN, users had to install the package from source, either using 
 
 ```
 devtools::install_github('kharchenkolab/N2R')
