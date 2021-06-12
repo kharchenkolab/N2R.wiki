@@ -51,7 +51,7 @@ export PATH="/usr/local/opt/llvm/bin:$PATH"
 export LDFLAGS="-L/usr/local/opt/llvm/lib"
 export CPPFLAGS="-I/usr/local/opt/llvm/include"
 ```
-Then, add the compiler paths to your ~/.R/Makevars file.
+Then, add the compiler paths to your `~/.R/Makevars` file.
 ```
 
 XCBASE:=$(shell xcrun --show-sdk-path)
